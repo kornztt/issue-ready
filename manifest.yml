@@ -6,6 +6,7 @@ modules:
         function: resolver
       render: native
       title: IssueReady — Data Quality
+      icon: resource:icon;icon.svg
   jira:issuePanel:
     - key: issue-ready-panel
       resource: panel
@@ -23,6 +24,7 @@ modules:
   rovo:agent:
     - key: issue-ready-agent
       name: IssueReady Data Auditor
+      icon: resource:icon;icon.svg
       description: >
         Audits Jira issues for data quality and tells you what is blocking
         triage. Answers only from measured audit results, never guesses.
