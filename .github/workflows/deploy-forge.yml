@@ -12,7 +12,7 @@ jobs:
           node-version: 24
       - run: npm install -g @forge/cli@latest
       - run: forge settings set usage-analytics false
-      - run: npm install
+      - run: npm install --ignore-scripts
       - run: forge whoami
         env:
           FORGE_EMAIL: kornshay@gmail.com
