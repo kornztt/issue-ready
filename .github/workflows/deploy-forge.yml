@@ -9,9 +9,13 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
-          node-version: 20
-      - run: npm install -g @forge/cli
+          node-version: 24
+      - run: npm install -g @forge/cli@latest
       - run: forge settings set usage-analytics false
+      - run: forge whoami
+        env:
+          FORGE_EMAIL: kornshay@gmail.com
+          FORGE_API_TOKEN: ${{ secrets.FORGE_API_TOKEN }}
       - run: forge deploy -e production --non-interactive
         env:
           FORGE_EMAIL: kornshay@gmail.com
